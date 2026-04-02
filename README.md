@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Jotsna 👋
 
-<!--
-**jotsnashelare/JotsnaShelare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Java Developer | Spring Boot | MySQL  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I am an MCA graduate with strong knowledge in Java, Spring Boot, and backend development. I am actively looking for Software Developer opportunities.
+
+---
+
+## 🛠️ Skills
+- Java
+- Spring Boot
+- MySQL
+- HTML, CSS, JavaScript, React
+- REST API, JWT Authentication
+
+---
+
+## 📂 Projects
+- 📚 BookVault - Library Management System
+- Student CRUD Application
+
+---
+
+## 📫 Contact Me
+- Email: jyotsnashelare5@gmail.com  
+- LinkedIn: www.linkedin.com/in/jotsna-shelare-ba6118272  
+
+---
+⭐ Thank you for visiting my profile!
